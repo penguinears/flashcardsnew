@@ -1,114 +1,67 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Games</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<link rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
+<meta charset="UTF-8" />
+<title>Hero Banner</title>
 <style>
-  body {
+  body, html {
     margin: 0;
-    font-family: system-ui, sans-serif;
-    background: #fff;
-    color: #111;
-    padding: 20px;
-  }
-        .header {
-  padding: 60px;
-  text-align: center;
-  background: #1abc9c;
-  color: white;
-  font-size: 30px;
-}
-
-  .back-btn {
-    display: inline-block;
-    padding: 8px 16px;
-    border-radius: 999px;
-    background: rgb(177,151,252);
-    color: #fff;
-    text-decoration: none;
-    margin-bottom: 20px;
-    font-size: 0.95rem;
+    padding: 0;
+    height: 100%;
   }
 
-  h1 {
-    margin-bottom: 20px;
-  }
-
-  .games-row {
+  .hero {
+    height: 100vh; /* full screen */
+    background-image:
+      linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+      url("images/games.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
     display: flex;
-    gap: 20px;
-    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    text-align: center;
+    padding: 0 20px;
   }
 
-.game-box {
-  flex: 1;
-  min-width: 180px;
-  background: #ffffff;
-  border-radius: 14px;
-  padding: 16px;
-  text-align: center;
-  cursor: pointer;
-  transition: 0.15s;
-}
-
-  .game-box:hover {
-    background: #eee4ff;
-    transform: translateY(-2px);
-  }
-
-  .game-box img {
-    width: 80px;
-    height: 80px;
-    object-fit: contain;
+  .hero h1 {
+    font-size: 3rem;
     margin-bottom: 10px;
   }
 
-  .game-title {
-    font-size: 1rem;
-    font-weight: 600;
-    margin-bottom: 4px;
+  .hero p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
   }
 
-  .coming {
-    margin-top: 30px;
-    font-size: 0.9rem;
-    color: #777;
+  .hero button {
+    padding: 12px 30px;
+    font-size: 1rem;
+    border: none;
+    background: #fff;
+    color: #000;
+    cursor: pointer;
+    border-radius: 4px;
+  }
+
+  .hero button:hover {
+    background: #000;
+    color: #fff;
   }
 </style>
 </head>
-
 <body>
 
-
-    <div class="header">
-      <a class="back-btn" href="index.html">◂ Back</a>
-      <h1><bold>Game</bold> Page</h1>
-    <p>The New super dupa fun way to revise.</p>
-    </div>
-  <br><br>
-
-<div class="games-row">
-
-  <!-- Flappy Flashcards -->
-  <div class="game-box" onclick="window.location='flappycards.html'">
-    <img src="images/flappyicon.png" alt="Flappy Flashcards">
-    <div class="game-title">Flappy Flashcards</div>
+<div class="hero">
+  <div>
+   
   </div>
-
-  <!-- Snake -->
-  <div class="game-box" onclick="window.location='snake.html'">
-    <img src="images/snake.png" alt="Snake">
-    <div class="game-title">Snake</div>
-  </div>
-
+  
 </div>
-
-<div class="coming">more coming soon...</div>
+  <a href="flappybird.html"><img src=data:image/webp;base64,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"><p>flappy bird</p></p></a>
 
 </body>
 </html>

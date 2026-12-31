@@ -1,72 +1,57 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<title>Hero Banner</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Games - RevisionMade.fun</title>
 <style>
-  body, html {
+  body {
     margin: 0;
-    padding: 0;
-    height: 100%;
+    font-family: Georgia, "Times New Roman", serif;
   }
 
   .hero {
-    height: 100vh; /* full screen */
-    background-image:
+    height: 35vh;
+    background:
       linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
-      url("images/games.jpg");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    position: relative;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    color: #fff;
-    text-align: center;
+      url("images/games.jpg") center / cover no-repeat;
+  }
+
+  .games {
+    max-width: 420px;
+    margin: 24px auto;
     padding: 0 20px;
   }
 
-  .hero h1 {
-    font-size: 3rem;
-    margin-bottom: 10px;
-  }
-
-  .hero p {
-    font-size: 1.2rem;
+  .game {
+    display: block;
     margin-bottom: 20px;
+    border: 2px solid black;
+    box-shadow: 4px 4px 0 black;
+    font-size: 1.2rem;
+    text-align: center;
   }
 
-  .hero button {
-    padding: 12px 30px;
-    font-size: 1rem;
-    border: none;
-    background: #fff;
-    color: #000;
-    cursor: pointer;
-    border-radius: 4px;
+  .game img {
+    display: block;
+    width: 100%;
+    height: auto;
   }
 
-  .hero button:hover {
-    background: #000;
-    color: #fff;
+  .game:active {
+    transform: translate(4px, 4px);
+    box-shadow: none;
   }
-
-.game img { display: block; width: 100%; margin-bottom: 16px; border: 2px solid black;}
-button { font-size: 20px; padding: 12px 24px; background: #1abc9c; border: 2px solid black; cursor: pointer; }
 </style>
 </head>
 <body>
 
-<div class="hero">
-  <div>
-   
-  </div>
-  
+<div class="hero"></div>
+
+<div class="games">
+  <a class="game" href="flappycards.html"><img src="1.png" alt="Flappy Bird"></a>
+  <a class="game" href="dino.html"><img src="2.png" alt="No wifi dino game"></a>
 </div>
- 
-    <a class="game" href="flappycards.html"><img src="1.png" alt="flappybird"></a>
-    <br>
-    <a class="game" href="dino.html"><img src="2.png" alt="no wifi dino game"></a>
+
 </body>
 </html>
